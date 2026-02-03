@@ -16,7 +16,7 @@ A pixel-perfect clone of the [Cursor.ai]() website built with pure HTML and CSS.
 
 ## 🚀 Demo
 
-[Live Demo](#) <!-- Add your live demo link here -->
+[Live Demo](https://abhi-cursor-clone.netlify.app/) <!-- Add your live demo link here -->
 
 
 
